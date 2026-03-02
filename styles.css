@@ -1,0 +1,325 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primario: #2b4257;
+    --acentuado: #e85c3c;
+    --secundario: #1b1a1a;
+    --fondo: #f4f4f4;
+    --blanco: #ffffff;
+    --texto: #333333;
+    --sombra: rgba(0, 0, 0, 0.1);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--texto);
+    background-color: var(--blanco);
+}
+
+/* CONTENEDOR */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* HEADER */
+
+header {
+    background: var(--secundario);
+    padding: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.logo {
+    color: var(--blanco);
+    font-size: 1.5rem;
+    font-weight: 700;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 0;
+}
+.logo img {
+    height: 60px;
+    width: 60px;
+    object-fit: cover;
+    border-radius: 30%;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin-left: auto;
+    align-self: flex-end;
+    padding-bottom: 1rem;
+}
+
+nav ul a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul a:hover {
+    color: var(--acentuado);
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url('https://img.freepik.com/foto-gratis/experiencia-programacion-persona-que-trabaja-codigos-computadora_23-2150010125.jpg?semt=ais_rp_progressive&w=740&q=80');
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--blanco);
+    padding: 2rem;
+    margin-top: 60px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+/* SECCIONES */
+
+section {
+    padding: 6rem 0;
+}
+
+.seccion-gris {
+    background-color: var(--fondo);
+}
+
+.titulo-seccion {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--secundario);
+}
+
+/* CURSOS / TARJETAS */
+
+.grid-cursos {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.tarjeta {
+    flex: 1;
+    background: var(--blanco);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px var(--sombra);
+    transition: 0.3s;
+    border-top: 4px solid var(--primario);
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta-header {
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.tarjeta-azul   { 
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSNDywjDVEBm8fmwUa66eGqPTzMZCK3XhoTw&s);
+    background-size: cover;
+    background-position: center;}
+    
+
+.tarjeta-naranja { background: url(https://static.vecteezy.com/system/resources/previews/027/127/463/non_2x/javascript-logo-javascript-icon-transparent-free-png.png);
+    background-size: cover;
+    background-position: center; }
+    
+.tarjeta-verde  { background: url(https://www.salesforce.com/mx/blog/wp-content/uploads/sites/11/2023/09/por-que-investir-em-marketing-digital.jpg);
+    background-size: cover;
+    background-position: center; }
+
+.tarjeta-body {
+    padding: 1.5rem;
+}
+
+.etiqueta {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--acentuado);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+}
+
+.tarjeta-body h3 {
+    color: var(--primario);
+    margin-bottom: 0.8rem;
+}
+
+.tarjeta-body p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 1.2rem;
+}
+
+/* CONTACTO */
+
+.flex-contacto {
+    display: flex;
+    gap: 3rem;
+    align-items: flex-start;
+}
+
+.info-contacto p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    color: var(--primario);
+    font-weight: 500;
+}
+
+form {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.form-fila {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+}
+
+input,
+textarea {
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    width: 100%;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--primario);
+    box-shadow: 0 0 5px rgba(43, 66, 87, 0.3);
+}
+
+/* BOTONES */
+
+.btn {
+    background: var(--primario);
+    color: var(--blanco);
+    padding: 0.9rem 2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-family: inherit;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--acentuado);
+    transform: scale(1.02);
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--secundario);
+    padding: 1.8rem 0;
+}
+
+.footer-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.footer-contenido p {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.9rem;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+footer ul a {
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+footer ul a:hover {
+    color: var(--acentuado);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.2rem; }
+    .nosotros-contenido { flex-direction: column; }
+    .nosotros-img { width: 100%; }
+    .grid-cursos { flex-direction: column; }
+    .flex-contacto { flex-direction: column; }
+    .form-fila { grid-template-columns: 1fr; }
+    .footer-contenido { flex-direction: column; text-align: center; }
+    footer ul { justify-content: center; }
+}
